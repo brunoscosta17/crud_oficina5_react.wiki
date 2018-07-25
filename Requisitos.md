@@ -1,7 +1,3 @@
-Por favor leiam este documento do começo ao fim, com muita atenção. Dúvidas, entrar em contato com o responsável.
-
-O intuito deste teste é avaliar seus conhecimentos técnicos.
-
 O teste consiste no desenvolvimento de um sistema de agenda de contatos. O sistema deve ser protegido de acessos públicos, ou seja, exigir login e senha para entrada no sistema.
 
 Criar api com CRUD de contatos em NODEJS/EXPRESS/MONGODB
@@ -19,5 +15,3 @@ Possibilidade de filtro/busca do contato por nome e telefone.
 Um mesmo contato com nome e telefone já inseridos não pode ser inserido novamente (restrição de duplicidade de contato).
 
 Hospedar no github.
-
-Boa sorte e qualquer dúvida, estou a disposição.
